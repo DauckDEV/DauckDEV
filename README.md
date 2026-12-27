@@ -21,11 +21,11 @@
 
 <br>
 
-<!-- Badges -->
-<p>
-  <a href="https://finstuds.itch.io/fincraft"><img src="https://img.shields.io/badge/Play_FinCraft-itch.io-0A0D1F?style=for-the-badge&logo=itchdotio&logoColor=5FE3F0" alt="Play FinCraft on itch.io"></a>
-  <img src="https://img.shields.io/badge/Location-Philippines-0A0D1F?style=for-the-badge&logo=googlemaps&logoColor=5FE3F0" alt="Philippines">
-  <img src="https://img.shields.io/badge/Contributing-100%25_Free-0A0D1F?style=for-the-badge&logo=opensourceinitiative&logoColor=8B5CF6" alt="Free Contributions">
+<!-- Native Links / Pills (never break!) -->
+<p align="center">
+  <a href="https://finstuds.itch.io/fincraft"><strong>🎮 Play FinCraft on itch.io</strong></a> &nbsp;•&nbsp;
+  <code>📍 Philippines</code> &nbsp;•&nbsp;
+  <code>💜 100% Free & Open</code>
 </p>
 
 </div>
@@ -54,19 +54,27 @@ A voxel sandbox for Windows where **logic gates become registers**, **registers 
 | **World** | Nether, End, Void Titan, day and night cycle |
 | **Extensibility** | Python mods, texture packs, LAN multiplayer |
 
-## How the Computer is Built
-```mermaid
-flowchart LR
-    A[Lever] --> B[Logic gates]
-    B --> C[Registers]
-    C --> D[RAM]
-    D --> E[4-bit CPU]
-    F[Clock] --> E
-    E --> G[Monitor]
-    style A fill:#0A0D1F,stroke:#5FE3F0,color:#fff
-    style B fill:#0A0D1F,stroke:#5FE3F0,color:#fff
-    style C fill:#0A0D1F,stroke:#5FE3F0,color:#fff
-    style D fill:#0A0D1F,stroke:#8B5CF6,color:#fff
-    style E fill:#8B5CF6,stroke:#fff,color:#fff
-    style F fill:#0A0D1F,stroke:#5FE3F0,color:#fff
-    style G fill:#5FE3F0,stroke:#0A0D1F,color:#0A0D1F
+## Languages
+<p align="center">
+  <img src="python.gif" alt="Python" width="48%">
+  <img src="lua.gif" alt="Lua, learning" width="48%">
+</p>
+<p align="center">
+  <code>Python (main)</code> &nbsp;•&nbsp; <code>Lua (still learning)</code>
+</p>
+
+## Tools
+<p align="center">
+  <code>pygame-ce</code> &nbsp;•&nbsp; <code>OpenGL</code> &nbsp;•&nbsp; <code>PyInstaller</code> &nbsp;•&nbsp; <code>GitHub Actions</code>
+</p>
+
+## Currently
+- Porting **FinCraft** to Android, starting with the renderer
+- Working toward a more programmable in-game computer
+- Building and sharing projects for free for anyone to enjoy
+
+---
+
+<div align="center">
+  <sub>FinCraft is developed with AI assistance. Logo art generated with Gemini.</sub>
+</div>
